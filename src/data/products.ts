@@ -51,16 +51,16 @@ const brokenFaceJacketImage = (number: string) =>
     `/assets/collection%205/${encodeURIComponent(`BOY ALONE — SHINING THROUGH THE PAIN BROKEN FACE & GRILLS GRAPHIC WORKWEAR JACKETIMG_${number}.webp`)}`;
 
 const shiningPainJacketImage = (number: string) =>
-    `/assets/Collection%206/${encodeURIComponent(`SHINING THROUGH THE PAIN WORK JACKETIMG_${number}.JPEG`)}`;
+    `/assets/Collection%206/${encodeURIComponent(`SHINING THROUGH THE PAIN WORK JACKETIMG_${number}.webp`)}`;
 
 const visionThroughPainJacketImage = (number: string) =>
-    `/assets/Collection%206/${encodeURIComponent(`VISION THROUGH THE PAIN WORK JACKETIMG_${number}.JPG`)}`;
+    `/assets/Collection%206/${encodeURIComponent(`VISION THROUGH THE PAIN WORK JACKETIMG_${number}.webp`)}`;
 
 const sinNoMoreWorkJacketImage = (number: string) =>
-    `/assets/Collection%206/${encodeURIComponent(`SIN NO MORE WORK JACKETIMG_${number}.JPG`)}`;
+    `/assets/Collection%206/${encodeURIComponent(`SIN NO MORE WORK JACKETIMG_${number}.webp`)}`;
 
 const shatteredVisionImage = (number: string) =>
-    `/assets/Collection%206/${encodeURIComponent(`SHATTERED VISION WORK JACKETIMG_${number}.JPG`)}`;
+    `/assets/Collection%206/${encodeURIComponent(`SHATTERED VISION WORK JACKETIMG_${number}.webp`)}`;
 
 const angelTearsImage = (number: string) =>
     `/assets/collection%205/${encodeURIComponent(`ANGEL TEARS — SIN NO MORE SWEATSHIRTIMG_${number}.JPEG`)}`;
