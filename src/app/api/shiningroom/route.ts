@@ -1,6 +1,6 @@
 import { NextResponse } from "next/server";
 import { requireOwner } from "@/lib/shiningroom/server";
-import { validateProduct } from "@/lib/shiningroom/validation";
+import { validateProduct, workJacketSmallOnly } from "@/lib/shiningroom/validation";
 import { getAllProducts } from "@/data/products";
 export const dynamic = "force-dynamic";
 
@@ -23,7 +23,16 @@ export async function GET(request: Request) {
         "Unable to load the store. Verify the database connection and apply the Shining Room migration.",
       );
     return NextResponse.json(
-      { products: products.data, settings: settings.data },
+      {
+        products: products.data.map((row) => ({
+          ...row,
+          data: workJacketSmallOnly(row.data),
+          published_data: row.published_data
+            ? workJacketSmallOnly(row.published_data)
+            : null,
+        })),
+        settings: settings.data,
+      },
       { headers: { "Cache-Control": "no-store" } },
     );
   } catch (error) {

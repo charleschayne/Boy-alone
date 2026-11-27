@@ -1,4 +1,13 @@
 import type { Product } from "@/data/products";
+
+export function workJacketSmallOnly(product: Product): Product {
+  if (!/\bwork(?:wear)?\s+jacket\b/i.test(product.name)) return product;
+  return {
+    ...product,
+    colors: product.colors.map((color) => ({ ...color, sizes: ["Small"] })),
+  };
+}
+
 export function validateProduct(value: unknown, publishing = true): Product {
   if (!value || typeof value !== "object")
     throw new Error("Product is required.");
@@ -90,5 +99,5 @@ export function validateProduct(value: unknown, publishing = true): Product {
       !p.releaseSchedule.every((d) => text(d.label, 200) && text(d.dates, 200)))
   )
     throw new Error("Invalid release schedule.");
-  return p;
+  return workJacketSmallOnly(p);
 }

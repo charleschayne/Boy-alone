@@ -206,7 +206,7 @@ const fall26Collections: Collection[] = [
                 tagline: 'LEAVE THE SIN. KEEP THE SCARS. ⚔️',
                 images: ['9696.webp', '9680.webp', '9723.webp', '9630.webp', '9702.webp', '9721.webp', '9664.webp', '9583.webp'].map(workwearJacketImage),
                 colors: [
-                    { name: 'Black', hex: '#000000', sizes: ['Small', 'Medium', 'Large', '3X-Large'], featuredImage: workwearJacketImage('9696.webp') },
+                    { name: 'Black', hex: '#000000', sizes: ['Small'], featuredImage: workwearJacketImage('9696.webp') },
                 ],
             },
             {
@@ -232,7 +232,7 @@ const fall26Collections: Collection[] = [
                 tagline: 'THE FACE STAYED BROKEN. THE GRILLS KEPT SHINING. ⚔️',
                 images: ['9872', '9881', '9898', '9912', '9953'].map(brokenFaceJacketImage),
                 colors: [
-                    { name: 'Black', hex: '#000000', sizes: ['Small', 'Medium', 'Large', '3X-Large'], featuredImage: brokenFaceJacketImage('9872') },
+                    { name: 'Black', hex: '#000000', sizes: ['Small'], featuredImage: brokenFaceJacketImage('9872') },
                 ],
             },
             {

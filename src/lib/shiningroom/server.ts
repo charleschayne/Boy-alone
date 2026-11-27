@@ -1,6 +1,7 @@
 import "server-only";
 import { createClient } from "@supabase/supabase-js";
 import { collections as staticCollections, type Product, type Collection } from "@/data/products";
+import { workJacketSmallOnly } from "@/lib/shiningroom/validation";
 import { cache } from "react";
 
 export function database() {
@@ -80,7 +81,7 @@ async function databaseCollections(): Promise<Collection[]> {
   return (data as ProductRecord[])
     .filter((row) => row.published_data)
     .map((row) => {
-      const p = row.published_data!;
+      const p = workJacketSmallOnly(row.published_data!);
       return {
         id: p.id,
         name: p.name,
