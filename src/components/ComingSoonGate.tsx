@@ -8,10 +8,12 @@ const ComingSoonGate = ({ message = '' }: { message?: string }) => {
     const [name, setName] = useState('');
     const [email, setEmail] = useState('');
     const [phone, setPhone] = useState('');
+    const [errorMessage, setErrorMessage] = useState('');
     const [status, setStatus] = useState<'idle' | 'submitting' | 'success' | 'error'>('idle');
 
     const handleSubmit = async (e: React.FormEvent) => {
         e.preventDefault();
+        setErrorMessage('');
         setStatus('submitting');
 
         try {
@@ -25,10 +27,12 @@ const ComingSoonGate = ({ message = '' }: { message?: string }) => {
                 }),
             });
 
-            if (!res.ok) throw new Error('Failed to submit');
+            const result = await res.json().catch(() => null);
+            if (!res.ok) throw new Error(result?.error || 'We could not save your signup. Please try again.');
 
             setStatus('success');
-        } catch {
+        } catch (error) {
+            setErrorMessage(error instanceof Error ? error.message : 'We could not save your signup. Please try again.');
             setStatus('error');
         }
     };
@@ -90,13 +94,11 @@ const ComingSoonGate = ({ message = '' }: { message?: string }) => {
                                 disabled={status === 'submitting'}
                                 className="mt-2 bg-white px-3 py-2.5 text-[10px] font-bold uppercase tracking-[0.3em] text-black transition-colors hover:bg-white/90 disabled:opacity-50"
                             >
-                                {message && <p className="mb-6 text-sm text-white/80">{message}</p>}
-                    {status === 'submitting' ? 'JOINING...' : 'JOIN'}
+                                {status === 'submitting' ? 'JOINING...' : 'JOIN'}
                             </button>
-                            {message && <p className="mb-6 text-sm text-white/80">{message}</p>}
-                    {status === 'error' && (
-                                <p className="text-[10px] uppercase tracking-wider text-red-400">
-                                    Something went wrong. Try again.
+                            {status === 'error' && (
+                                <p role="alert" className="text-[10px] uppercase tracking-wider text-red-400">
+                                    {errorMessage}
                                 </p>
                             )}
                         </form>

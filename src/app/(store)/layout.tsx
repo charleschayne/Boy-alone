@@ -7,10 +7,9 @@ export default async function StoreLayout({
   children: React.ReactNode;
 }) {
   const settings = await storeSettings();
-  const locked = true;
-  return locked ? (
-    <ComingSoonGate message={settings.closed_message} />
-  ) : (
+  return settings.is_open ? (
     children
+  ) : (
+    <ComingSoonGate message={settings.closed_message} />
   );
 }

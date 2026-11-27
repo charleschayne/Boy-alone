@@ -50,6 +50,18 @@ const workwearJacketImage = (filename: string) =>
 const brokenFaceJacketImage = (number: string) =>
     `/assets/collection%205/${encodeURIComponent(`BOY ALONE — SHINING THROUGH THE PAIN BROKEN FACE & GRILLS GRAPHIC WORKWEAR JACKETIMG_${number}.webp`)}`;
 
+const shiningPainJacketImage = (number: string) =>
+    `/assets/Collection%206/${encodeURIComponent(`SHINING THROUGH THE PAIN WORK JACKETIMG_${number}.JPEG`)}`;
+
+const visionThroughPainJacketImage = (number: string) =>
+    `/assets/Collection%206/${encodeURIComponent(`VISION THROUGH THE PAIN WORK JACKETIMG_${number}.JPG`)}`;
+
+const sinNoMoreWorkJacketImage = (number: string) =>
+    `/assets/Collection%206/${encodeURIComponent(`SIN NO MORE WORK JACKETIMG_${number}.JPG`)}`;
+
+const shatteredVisionImage = (number: string) =>
+    `/assets/Collection%206/${encodeURIComponent(`SHATTERED VISION WORK JACKETIMG_${number}.JPG`)}`;
+
 const angelTearsImage = (number: string) =>
     `/assets/collection%205/${encodeURIComponent(`ANGEL TEARS — SIN NO MORE SWEATSHIRTIMG_${number}.JPEG`)}`;
 
@@ -62,6 +74,95 @@ const fall26Collections: Collection[] = [
         featuredImage: hoodieImage('9212'),
         hoverImage: hoodieImage('9199'),
         products: [
+            {
+                id: 'sin-no-more-work-jacket',
+                name: 'SIN NO MORE WORK JACKET',
+                slug: 'sin-no-more-work-jacket',
+                price: '$100.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Black zip-up work jacket featuring a tearful character across the front and bold red SIN NO MORE lettering on the back. A prayer for mercy, worn on fabric.',
+                details: [
+                    'Collared neckline',
+                    'Full-zip front',
+                    'Oversized front character graphic',
+                    'Red SIN NO MORE back graphic',
+                    'Red BOY ALONE chest branding',
+                    'Black with red graphic',
+                    'Available in Small (S) only',
+                ],
+                tagline: 'A prayer for mercy, worn on fabric.',
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$90.00' }],
+                images: ['6037', '6038', '6039', '6041'].map(sinNoMoreWorkJacketImage),
+                colors: [
+                    { name: 'Black / Red Graphic', hex: '#000000', sizes: ['Small'], featuredImage: sinNoMoreWorkJacketImage('6037') },
+                ],
+            },
+            {
+                id: 'vision-through-the-pain-work-jacket',
+                name: 'VISION THROUGH THE PAIN WORK JACKET',
+                slug: 'vision-through-the-pain-work-jacket',
+                price: '$100.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Black zip-up work jacket featuring the scarred BOY ALONE character in stacked sunglasses and gold grills. Life left scars. The vision survived.',
+                details: [
+                    'Collared neckline',
+                    'Full-zip front',
+                    'Oversized character graphics on front and back',
+                    'Red BOY ALONE chest branding',
+                    'Black with multicolor graphic',
+                    'Available in Small (S) only',
+                ],
+                tagline: 'Life left scars. The vision survived.',
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$90.00' }],
+                images: ['6029', '6042', '6043'].map(visionThroughPainJacketImage),
+                colors: [
+                    { name: 'Black / Multicolor Graphic', hex: '#000000', sizes: ['Small'], featuredImage: visionThroughPainJacketImage('6029') },
+                ],
+            },
+            {
+                id: 'shining-through-the-pain-work-jacket',
+                name: 'SHINING THROUGH THE PAIN WORK JACKET',
+                slug: 'shining-through-the-pain-work-jacket',
+                price: '$100.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Black zip-up work jacket with oversized red SHINING THROUGH THE PAIN lettering across the front. Wear the pain. Keep the shine.',
+                details: [
+                    'Collared neckline',
+                    'Full-zip front',
+                    'Distressed red lettering',
+                    'BOY ALONE chest branding',
+                    'Black with red graphic',
+                    'Available in Small (S) only',
+                ],
+                tagline: 'Wear the pain. Keep the shine.',
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$90.00' }],
+                images: ['2331', '2345', '2368'].map(shiningPainJacketImage),
+                colors: [
+                    { name: 'Black / Red Graphic', hex: '#000000', sizes: ['Small'], featuredImage: shiningPainJacketImage('2331') },
+                ],
+            },
+            {
+                id: 'shattered-vision-work-jacket',
+                name: 'SHATTERED VISION WORK JACKET',
+                slug: 'shattered-vision-work-jacket',
+                price: '$100.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Black zip-up work jacket featuring distressed character artwork on the front and back, finished with BOY ALONE branding. Damaged, but still shining.',
+                details: [
+                    'Collared neckline',
+                    'Full-zip front',
+                    'Front and back graphics',
+                    'BOY ALONE chest and back branding',
+                    'Black',
+                    'Available in Small (S) only',
+                ],
+                tagline: 'Damaged, but still shining.',
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$90.00' }],
+                images: ['6031', '6032', '6033'].map(shatteredVisionImage),
+                colors: [
+                    { name: 'Black', hex: '#000000', sizes: ['Small'], featuredImage: shatteredVisionImage('6031') },
+                ],
+            },
             {
                 id: 'angel-tears-sin-no-more-sweatshirt',
                 name: 'ANGEL TEARS — SIN NO MORE SWEATSHIRT',
