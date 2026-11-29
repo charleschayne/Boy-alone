@@ -49,6 +49,7 @@ export type ProductRecord = {
   published_sort_order: number;
   updated_at: string;
 };
+const FORCE_STOREFRONT_CLOSED = true;
 export const storeSettings = cache(async (): Promise<StoreSettings> => {
   try {
     const { data, error } = await database()
@@ -62,8 +63,12 @@ export const storeSettings = cache(async (): Promise<StoreSettings> => {
     return { id: 1, is_open: true, closed_message: "", updated_at: "" };
   }
 });
+export const storefrontIsOpen = cache(async () => {
+  if (FORCE_STOREFRONT_CLOSED) return false;
+  return (await storeSettings()).is_open;
+});
 export async function publishedCollections(): Promise<Collection[]> {
-  if (!(await storeSettings()).is_open) return [];
+  if (!(await storefrontIsOpen())) return [];
   try {
     return await databaseCollections();
   } catch {

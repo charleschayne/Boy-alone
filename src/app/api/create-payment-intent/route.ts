@@ -1,10 +1,10 @@
 import { NextRequest, NextResponse } from "next/server";
 import Stripe from "stripe";
-import { publishedCollections, storeSettings } from "@/lib/shiningroom/server";
+import { publishedCollections, storefrontIsOpen } from "@/lib/shiningroom/server";
 import { getPromoDiscountRate } from "@/lib/promo";
 export async function POST(req: NextRequest) {
   try {
-    if (!(await storeSettings()).is_open)
+    if (!(await storefrontIsOpen()))
       return NextResponse.json(
         { error: "The store is currently closed." },
         { status: 403 },
