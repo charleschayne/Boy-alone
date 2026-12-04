@@ -62,6 +62,21 @@ const sinNoMoreWorkJacketImage = (number: string) =>
 const shatteredVisionImage = (number: string) =>
     `/assets/Collection%206/${encodeURIComponent(`SHATTERED VISION WORK JACKETIMG_${number}.webp`)}`;
 
+const boyAlone302JacketImage = (number: string) =>
+    `/assets/collection%207/${encodeURIComponent(`BOY ALONE 302 WORKWEAR JACKETIMG_${number}.webp`)}`;
+
+const woodlandCamoThermalImage = (number: string) =>
+    `/assets/collection%207/${encodeURIComponent(`BOY ALONE 302 WOODLAND CAMO THERMALIMG_${number}.webp`)}`;
+
+const woodlandCamoThermalDetailImage = (filename: string) =>
+    `/assets/collection%207/${encodeURIComponent(filename)}`;
+
+const shiningPainHoodieImage = (number: string) =>
+    `/assets/collection%207/${encodeURIComponent(`BOY ALONE SHINING THROUGH THE PAIN HOODIEIMG_${number}.webp`)}`;
+
+const damagedFaceBoxyLongSleeveImage =
+    '/assets/collection%207/BOY%20ALONE%20DAMAGED%20FACE%20BOXY%20LONG.webp';
+
 const angelTearsImage = (number: string) =>
     `/assets/collection%205/${encodeURIComponent(`ANGEL TEARS — SIN NO MORE SWEATSHIRTIMG_${number}.JPEG`)}`;
 
@@ -74,6 +89,100 @@ const fall26Collections: Collection[] = [
         featuredImage: hoodieImage('9212'),
         hoverImage: hoodieImage('9199'),
         products: [
+            {
+                id: 'boy-alone-damaged-face-boxy-long-sleeve-tee',
+                name: 'BOY ALONE DAMAGED FACE BOXY LONG SLEEVE TEE',
+                slug: 'boy-alone-damaged-face-boxy-long-sleeve-tee',
+                price: '$80.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Dirty white boxy long-sleeve tee featuring signature artwork on the front and back, symbolizing pain, survival, and resilience.',
+                details: [
+                    'Relaxed boxy fit',
+                    'Dropped shoulders',
+                    'Ribbed crew neckline',
+                    'Long-sleeve construction',
+                    'Oversized front and back graphic prints',
+                    'Dirty White',
+                    'Available in Small, Medium, Large, X-Large, and 2X-Large',
+                ],
+                discountPrices: [{ label: '10% Member Price (code BA10) + Free Shipping', price: '$72.00' }],
+                images: [damagedFaceBoxyLongSleeveImage],
+                colors: [
+                    { name: 'Dirty White', hex: '#E8E4D8', sizes: ['Small', 'Medium', 'Large', 'X-Large', '2X-Large'], featuredImage: damagedFaceBoxyLongSleeveImage },
+                ],
+            },
+            {
+                id: 'boy-alone-302-workwear-jacket',
+                name: 'BOY ALONE 302 WORKWEAR JACKET',
+                slug: 'boy-alone-302-workwear-jacket',
+                price: '$100.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Black workwear jacket featuring oversized yellow BOY ALONE graphics with the signature 302 design.',
+                details: [
+                    'Classic workwear silhouette',
+                    'Full-zip closure',
+                    'Structured collar',
+                    'Front pockets',
+                    'Quilted interior lining',
+                    'Oversized signature graphics',
+                    'Black',
+                    'Available in Small (S) only',
+                ],
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$90.00' }],
+                images: ['6720', '6718', '6719', '6727'].map(boyAlone302JacketImage),
+                colors: [
+                    { name: 'Black', hex: '#000000', sizes: ['Small'], featuredImage: boyAlone302JacketImage('6720') },
+                ],
+            },
+            {
+                id: 'boy-alone-302-woodland-camo-thermal',
+                name: 'BOY ALONE 302 WOODLAND CAMO THERMAL',
+                slug: 'boy-alone-302-woodland-camo-thermal',
+                price: '$75.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Woodland camo thermal featuring oversized yellow BOY ALONE graphics with the signature 302 design.',
+                details: [
+                    'Waffle-knit thermal fabric',
+                    'Woodland camouflage pattern',
+                    'Ribbed neckline and cuffs',
+                    'Long-sleeve construction',
+                    'Oversized signature graphics',
+                ],
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$67.50' }],
+                images: [
+                    woodlandCamoThermalDetailImage('IMG_6717.webp'),
+                    woodlandCamoThermalImage('6717'),
+                    woodlandCamoThermalImage('6721'),
+                    woodlandCamoThermalDetailImage('IMG_6726.webp'),
+                    woodlandCamoThermalImage('6726'),
+                ],
+                colors: [
+                    { name: 'Woodland Camo', hex: '#4B5320', sizes: ['Small', 'Medium', 'Large', 'X-Large', '2X-Large'], featuredImage: woodlandCamoThermalDetailImage('IMG_6717.webp') },
+                ],
+            },
+            {
+                id: 'boy-alone-shining-through-the-pain-hoodie',
+                name: 'BOY ALONE SHINING THROUGH THE PAIN HOODIE',
+                slug: 'boy-alone-shining-through-the-pain-hoodie',
+                price: '$65.00',
+                collection: 'Shining Through the Pain — Fall/Winter',
+                description: 'Heavyweight hoodie featuring oversized SHINING THROUGH THE PAIN graphics in signature distressed typography.',
+                details: [
+                    'Premium heavyweight fabric',
+                    'Relaxed fit',
+                    'Drawstring-free hood',
+                    'Front kangaroo pocket',
+                    'Ribbed cuffs and hem',
+                    'Oversized front graphic',
+                    'Final production hoodie is drawstring-free; campaign photos show samples with drawstrings.',
+                ],
+                discountPrices: [{ label: '10% Member Price (code BA10)', price: '$58.50' }],
+                images: ['6729', '6728', '6730', '6731'].map(shiningPainHoodieImage),
+                colors: [
+                    { name: 'Black/Red', hex: '#000000', sizes: ['Small', 'Medium', 'Large', 'X-Large', '2X-Large'], featuredImage: shiningPainHoodieImage('6729') },
+                    { name: 'White/Black', hex: '#FFFFFF', sizes: ['Small', 'Medium', 'Large', 'X-Large', '2X-Large'], featuredImage: shiningPainHoodieImage('6728') },
+                ],
+            },
             {
                 id: 'sin-no-more-work-jacket',
                 name: 'SIN NO MORE WORK JACKET',

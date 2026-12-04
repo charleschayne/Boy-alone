@@ -49,7 +49,7 @@ export type ProductRecord = {
   published_sort_order: number;
   updated_at: string;
 };
-const FORCE_STOREFRONT_CLOSED = true;
+const FORCE_STOREFRONT_CLOSED = false;
 export const storeSettings = cache(async (): Promise<StoreSettings> => {
   try {
     const { data, error } = await database()
