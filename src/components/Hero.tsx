@@ -10,8 +10,8 @@ const Hero = ({ collection }: { collection?: Collection }) => {
         <section className="relative flex min-h-screen w-full flex-col overflow-hidden text-white bg-black md:block md:h-screen md:min-h-[600px]">
             <div className="relative aspect-[2/3] w-full shrink-0 overflow-hidden md:absolute md:inset-0 md:aspect-auto md:h-full">
                 <Image
-                    src="/assets/Collection%206/IMG_6040.webp"
-                    alt="Boy Alone collection campaign photo"
+                    src="/assets/collection%207/BOY%20ALONE%20SHINING%20THROUGH%20THE%20PAIN%20HOODIEIMG_6730.webp"
+                    alt="Boy Alone Shining Through the Pain hoodie"
                     fill
                     className="object-cover object-center"
                     priority
